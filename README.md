@@ -1,8 +1,12 @@
 # Three.js Car Scroll
 
+**[Canlı demoyu aç ↗](https://seyf02.github.io/threejs-car-scroll/)** · [3D otomobil](https://seyf02.github.io/threejs-car-scroll/models.html?model=car) · [V8 motor](https://seyf02.github.io/threejs-car-scroll/models.html?model=engine)
+
+Kurulum gerekmez. Tam demoda aşağı kaydırarak otomobilden motora geçin.
+
 Kaydırdıkça otomobilin etrafında dönen kamera, altı aşamada açılan V8 ve devir göstergesi. Otomobil ve motor JavaScript ile oluşturulur. Harici model dosyası veya API anahtarı gerekmez.
 
-![Otomobilin açılış sahnesi](docs/hero.jpg)
+[![Otomobilin açılış sahnesi](docs/hero.jpg)](https://seyf02.github.io/threejs-car-scroll/)
 
 ## Çalıştırma
 
@@ -79,6 +83,10 @@ Otomobil için [createCar](src/home/car.js) aynı şekilde bir `group` döndür�
 | Altı motor etiketi | [src/home/engine.js](src/home/engine.js) |
 
 Örneğin kaportayı koyu mavi yapmak için `boya: 0x123c78`, motor kapağı için `plaka: 'V8'` yazın. Değişiklikten sonra yeniden derleyin. Metin ve istatistikler örnektir. Yayımdan önce kendi içeriklerinizi, e-posta adresinizi ve sayfa başlığınızı girin. Şablon yerel ve güvenilir içerik içindir. Kullanıcı girdilerini doğrudan HTML içine yerleştirmeyin.
+
+## Kendi GitHub Pages demonuzu yayımlama
+
+Kendi deponuzun `origin` olarak ayarlandığını `git remote -v` ile kontrol edin. `npm run deploy` komutu projeyi derler ve yalnızca `dist/` içeriğini `origin` üzerindeki `gh-pages` dalına gönderir. Kaynak dalını değiştirmez. İlk yayında GitHub Pages ayarlarında dal üzerinden yayını seçin ve `gh-pages` dalının kök klasörünü kullanın. Sonraki güncellemelerde aynı komutu yeniden çalıştırın.
 
 ## Lisans
 
