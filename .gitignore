@@ -1,0 +1,21 @@
+# Bağımlılıklar ve çıktı
+node_modules/
+dist/
+.wrangler/
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editör
+.vscode/
+.idea/
+
+# Günlükler
+*.log
+
+# Ortam ve sırlar
+.env
+.env.*
+.dev.vars
