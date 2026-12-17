@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr" class="yukleniyor">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07080b" />
+  <title>APEX · Otomobil stüdyosu</title>
+  <meta name="description" content="Kaydırarak keşfedilen üç boyutlu otomobil ve motor şablonu." />
+  <link rel="icon" href="data:," />
+  <style>html,body{background:#07080b}html{overflow-x:clip}html.yukleniyor,html.yukleniyor body{overflow:hidden}#yukleme{z-index:100;color:#eef0f4;background:radial-gradient(60% 50%,#12151c 0%,#07080b 70%);place-items:center;font-family:JetBrains Mono,ui-monospace,monospace;transition:opacity .6s cubic-bezier(.2,.7,.1,1),visibility .6s;display:grid;position:fixed;inset:0}#yukleme.bitti{opacity:0;visibility:hidden}#yukleme .yk-ic{justify-items:center;gap:14px;display:grid}#yukleme [data-gauge]{aspect-ratio:1;width:min(52vw,220px)}#yukleme .yk-sayi{letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin-top:-70px;font-size:30px;font-weight:600}#yukleme .yk-sayi small{color:#a0a7b4;margin-left:2px;font-size:13px}#yukleme .yk-not{letter-spacing:.22em;text-transform:uppercase;color:#646b78;margin-top:34px;font-size:11px}</style>
+  <script type="module" crossorigin src="./assets/index-HDvEqHEj.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/site-Dox6nrzk.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-uYvRpKm2.css">
+</head>
+<body>
+  <div id="yukleme" role="status" aria-live="polite" aria-label="Sayfa yükleniyor">
+    <div class="yk-ic">
+      <div data-gauge></div>
+      <div class="yk-sayi"><span data-pct>0</span><small>%</small></div>
+      <div class="yk-not">Motor ısınıyor</div>
+    </div>
+  </div>
+  <canvas id="sahne" aria-hidden="true"></canvas>
+  <div id="motor-etiketler" aria-hidden="true"></div>
+  <main id="icerik"></main>
+  <script>
+    // Güvenlik: betik yüklenemezse yükleme ekranı sayfayı kilitli bırakmasın
+    setTimeout(function () {
+      document.documentElement.classList.remove('yukleniyor');
+      var y = document.getElementById('yukleme'); if (y) y.classList.add('bitti');
+      document.body.classList.add('basladi');
+    }, 15000);
+  </script>
+</body>
+</html>
